@@ -4,6 +4,12 @@ I’m **Walid Sharif**, a founder in Perth. I use small experiments to explore d
 
 [My background](https://walidsharif.com/) · [My ORCID record](https://orcid.org/0009-0008-0214-3095) · [Ascentborn, entrepreneurship and mentorship](https://ascentborn.com/) · [Portfolio roadmap](https://github.com/walidsharif-dev/walidsharif-dev/blob/main/ROADMAP.md)
 
+## Civilisation 2222 · What would you fund first?
+
+In [Civilisation 2222](https://walidsharif.com/lab/civilisation-2222/), give two council members the same budget. Which constraint does each proposal leave unresolved? The fictional world links five experiments. The Planet futures model runs from 2026 to 2222.
+
+[Launch on Hugging Face](https://huggingface.co/spaces/walidsharif-dev/civilisation-2222) · [Explore the Innovation Laboratory](https://walidsharif.com/lab/) · [More experiments on Hugging Face](https://huggingface.co/walidsharif-dev)
+
 ## HARBOUR 2050 · Would a second crane help?
 
 I commissioned HARBOUR 2050 to compare dispatch decisions and crane capacity in a fictional terminal. OpenAI Codex assisted with development, analysis, testing and writing. The technical paper has not undergone external peer review, and the results have not been independently replicated.

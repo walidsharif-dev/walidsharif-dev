@@ -1,10 +1,12 @@
 [![Walid Sharif · Robotics, AI and venture decisions · Perth, Western Australia](harbour.jpg)](https://walidsharif-dev.github.io/harbour-2050/)
 
-I’m **Walid Sharif**, a founder in Perth. I build small experiments to explore decisions I’d face before backing a technology venture. How does a robot respond when its route disappears? How many deliveries would make it worth paying for?
+I’m **Walid Sharif**, a founder in Perth. I use small experiments to explore decisions I’d face before backing a technology venture. How does a robot respond when its route disappears? How many deliveries would make it worth paying for?
 
-[My background](https://walidsharif.com/) · [Ascentborn, entrepreneurship and mentorship](https://ascentborn.com/) · [Portfolio roadmap](https://github.com/walidsharif-dev/walidsharif-dev/blob/main/ROADMAP.md)
+[My background](https://walidsharif.com/) · [My ORCID record](https://orcid.org/0009-0008-0214-3095) · [Ascentborn, entrepreneurship and mentorship](https://ascentborn.com/) · [Portfolio roadmap](https://github.com/walidsharif-dev/walidsharif-dev/blob/main/ROADMAP.md)
 
 ## HARBOUR 2050 · Would a second crane help?
+
+I commissioned HARBOUR 2050 to compare dispatch decisions and crane capacity in a fictional terminal. OpenAI Codex assisted with development, analysis, testing and writing. The technical paper has not undergone external peer review, and the results have not been independently replicated.
 
 **[Run HARBOUR 2050](https://walidsharif-dev.github.io/harbour-2050/)** and choose **Add a crane**. The final lift still finishes at 32 simulated seconds. Change priority and one crane finishes at 28. Tighten the cut-off to 26 seconds. Which combination meets it now?
 

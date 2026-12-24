@@ -1,8 +1,16 @@
-[![Walid Sharif · Robotics, AI and venture decisions · Perth, Western Australia](harbour.jpg)](https://walidsharif-dev.github.io/night-shift/)
+[![Walid Sharif · Robotics, AI and venture decisions · Perth, Western Australia](harbour.jpg)](https://walidsharif-dev.github.io/harbour-2050/)
 
 I’m **Walid Sharif**, a founder in Perth. I build small experiments to explore decisions I’d face before backing a technology venture. How does a robot respond when its route disappears? How many deliveries would make it worth paying for?
 
 [My background](https://walidsharif.com/) · [Ascentborn, entrepreneurship and mentorship](https://ascentborn.com/) · [Portfolio roadmap](https://github.com/walidsharif-dev/walidsharif-dev/blob/main/ROADMAP.md)
+
+## HARBOUR 2050 · Would a second crane help?
+
+**[Run HARBOUR 2050](https://walidsharif-dev.github.io/harbour-2050/)** and choose **Add a crane**. The final lift still finishes at 32 simulated seconds. Change priority and one crane finishes at 28. Tighten the cut-off to 26 seconds. Which combination meets it now?
+
+The last tractor can reach the quay on time while the ship still misses its deadline. In the [research centre](https://walidsharif.com/research/harbour-2050/), test what a one-second delay costs across 65 possible lane closures.
+
+[Read the technical paper (PDF)](https://walidsharif.com/research/harbour-2050/Intelligence-Before-Infrastructure.pdf) · [View the project on GitHub](https://github.com/walidsharif-dev/harbour-2050)
 
 ## A night in the harbour
 
@@ -18,7 +26,7 @@ I’m **Walid Sharif**, a founder in Perth. I build small experiments to explore
 | [Pilot or Pass?](https://walidsharif-dev.github.io/pilot-or-pass/) | Increase monthly volume from 791 to 792 moves. | [Trial economics](https://github.com/walidsharif-dev/pilot-or-pass) |
 | [Lightwake](https://walidsharif-dev.github.io/lightwake/) | Draw three different prints from a single route history. | [Generative art](https://github.com/walidsharif-dev/lightwake) |
 
-## When a better route makes a worse rule
+## Night Shift · When a better route makes a worse rule
 
 Giving one robot priority resolved four blocked shifts in the simulation. Keeping that new order for every shift made the overall result worse. The original order completed **61 of 65** cases. The replacement completed **57**. Choosing among six orders for each known closure found a complete schedule for all 65.
 

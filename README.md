@@ -1,24 +1,24 @@
 [![Walid Sharif · Robotics, AI and venture decisions · Perth, Western Australia](harbour.jpg)](https://walidsharif-dev.github.io/harbour-2050/)
 
-I’m **Walid Sharif**, a founder in Perth. I use small experiments to explore decisions I’d face before backing a technology venture. How does a robot respond when its route disappears? How many deliveries would make it worth paying for?
+I’m **Walid Sharif**, an entrepreneur in Perth, Western Australia. I use simulations to explore how robotics can change transport and industrial operations. If a port misses its deadline, would you change the dispatch order or buy another crane?
 
-[My background](https://walidsharif.com/) · [My ORCID record](https://orcid.org/0009-0008-0214-3095) · [Ascentborn, entrepreneurship and mentorship](https://ascentborn.com/) · [Portfolio roadmap](https://github.com/walidsharif-dev/walidsharif-dev/blob/main/ROADMAP.md)
-
-## Civilisation 2222 · What would you fund first?
-
-In [Civilisation 2222](https://walidsharif.com/lab/civilisation-2222/), give two council members the same budget. Which constraint does each proposal leave unresolved? The fictional world links five experiments. The Planet futures model runs from 2026 to 2222.
-
-[Launch on Hugging Face](https://huggingface.co/spaces/walidsharif-dev/civilisation-2222) · [Explore the Innovation Laboratory](https://walidsharif.com/lab/) · [More experiments on Hugging Face](https://huggingface.co/walidsharif-dev)
+[About me](https://walidsharif.com/) · [Hugging Face](https://huggingface.co/walidsharif-dev) · [Kaggle](https://www.kaggle.com/walidsharifdev) · [ORCID](https://orcid.org/0009-0008-0214-3095) · [Ascentborn](https://ascentborn.com/) · [Research roadmap](https://github.com/walidsharif-dev/walidsharif-dev/blob/main/ROADMAP.md)
 
 ## HARBOUR 2050 · Would a second crane help?
 
-I commissioned HARBOUR 2050 to compare dispatch decisions and crane capacity in a fictional terminal. OpenAI Codex assisted with development, analysis, testing and writing. The technical paper has not undergone external peer review, and the results have not been independently replicated.
+**[Run the simulation](https://walidsharif-dev.github.io/harbour-2050/)** and choose **Add a crane**. In the opening scenario the final lift still finishes at 32 simulated seconds. Change the dispatch order and one crane finishes at 28. Tighten the cut-off to 26 seconds to see when the second crane matters.
 
-**[Run HARBOUR 2050](https://walidsharif-dev.github.io/harbour-2050/)** and choose **Add a crane**. The final lift still finishes at 32 simulated seconds. Change priority and one crane finishes at 28. Tighten the cut-off to 26 seconds. Which combination meets it now?
+Across 65 possible lane closures on this fictional quay, switching from order 123 to 231 gives one more on-time finish. It also doubles the number of incomplete shifts from four to eight. [Check the result](https://github.com/walidsharif-dev/harbour-2050#reproduce-the-closure-comparison) using the exported arrivals, one crane, four-second lifts and a 28-second cut-off.
 
-The last tractor can reach the quay on time while the ship still misses its deadline. In the [research centre](https://walidsharif.com/research/harbour-2050/), test what a one-second delay costs across 65 possible lane closures.
+I commissioned the simulation and used OpenAI Codex for development, analysis, testing and writing. The results await independent replication and the paper has yet to undergo external peer review.
 
-[Read the technical paper (PDF)](https://walidsharif.com/research/harbour-2050/Intelligence-Before-Infrastructure.pdf) · [View the project on GitHub](https://github.com/walidsharif-dev/harbour-2050)
+[Research notes](https://walidsharif.com/research/harbour-2050/) · [Technical paper (PDF)](https://walidsharif.com/research/harbour-2050/Intelligence-Before-Infrastructure.pdf) · [GitHub project](https://github.com/walidsharif-dev/harbour-2050)
+
+## Civilisation 2222 · What would you fund first?
+
+[Explore the fictional city](https://huggingface.co/spaces/walidsharif-dev/civilisation-2222) and compare two proposals with the same budget. Which constraint does each leave unresolved?
+
+[About Civilisation 2222](https://walidsharif.com/lab/civilisation-2222/) · [Innovation Laboratory](https://walidsharif.com/lab/)
 
 ## A night in the harbour
 
@@ -34,9 +34,9 @@ The last tractor can reach the quay on time while the ship still misses its dead
 | [Pilot or Pass?](https://walidsharif-dev.github.io/pilot-or-pass/) | Increase monthly volume from 791 to 792 moves. | [Trial economics](https://github.com/walidsharif-dev/pilot-or-pass) |
 | [Lightwake](https://walidsharif-dev.github.io/lightwake/) | Draw three different prints from a single route history. | [Generative art](https://github.com/walidsharif-dev/lightwake) |
 
-## Night Shift · When a better route makes a worse rule
+## Night Shift · Why do the counts change?
 
-Giving one robot priority resolved four blocked shifts in the simulation. Keeping that new order for every shift made the overall result worse. The original order completed **61 of 65** cases. The replacement completed **57**. Choosing among six orders for each known closure found a complete schedule for all 65.
+Night Shift counts all three arrivals within 40 seconds. Under order 123, **61 of 65** closures pass that test. In five of those shifts the last tractor arrives at 28 seconds. HARBOUR 2050 gives the crane until that same second to finish loading, so those five arrive too late for a four-second lift. That leaves **56 of 65** on time. Order 231 passes both tests in 57 cases. [Compare the two models](https://github.com/walidsharif-dev/walidsharif-dev/blob/main/ROADMAP.md#two-ways-to-count-a-shift).
 
 [Explore the closure map](https://walidsharif-dev.github.io/night-shift/dispatch.html) · [Reproduce the comparison](https://github.com/walidsharif-dev/night-shift#when-a-different-dispatch-order-helps) · [Read the results](https://github.com/walidsharif-dev/night-shift/blob/main/closures.csv)
 

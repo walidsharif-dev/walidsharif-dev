@@ -22,4 +22,4 @@ Use Inter Bold for the title, Playfair Display Italic for the final word, DM Mon
 2. Record one clear change and its result. Use a short silent film, onscreen text, a WebVTT file and a transcript. Link the animated preview separately so the README remains still.
 3. Put the result and demonstration link before method details. List the assumptions before drawing a conclusion.
 4. Use the same cover for release sharing and page previews. Check any new release against its example and display the version and limitations in the release notes.
-5. Use specific headings and descriptive links. Include references for borrowed methods and explain any use of AI assistance.
+5. Use specific headings and descriptive links. Cite borrowed methods. Link to the Editorial Policy once in each project README for general AI use. Keep specific research contributions, review status, third-party credits and required disclosures with the work.

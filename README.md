@@ -10,7 +10,7 @@ I’m **Walid Sharif**, an entrepreneur in Perth, Western Australia. I use simul
 
 Across 65 possible lane closures on this fictional quay, switching from order 123 to 231 gives one more on-time finish. It also doubles the number of incomplete shifts from four to eight. [Check the result](https://github.com/walidsharif-dev/harbour-2050#reproduce-the-closure-comparison) using the exported arrivals, one crane, four-second lifts and a 28-second cut-off.
 
-I commissioned the simulation and used OpenAI Codex for development, analysis, testing and writing. The results await independent replication and the paper has yet to undergo external peer review.
+I commissioned the simulation. The [project record](https://github.com/walidsharif-dev/harbour-2050#project-record) explains who contributed to the work. The results await independent replication and the paper has yet to undergo external peer review.
 
 [Research notes](https://walidsharif.com/research/harbour-2050/) · [Technical paper (PDF)](https://walidsharif.com/research/harbour-2050/Intelligence-Before-Infrastructure.pdf) · [GitHub project](https://github.com/walidsharif-dev/harbour-2050)
 
@@ -40,4 +40,6 @@ Night Shift counts all three arrivals within 40 seconds. Under order 123, **61 o
 
 [Explore the closure map](https://walidsharif-dev.github.io/night-shift/dispatch.html) · [Reproduce the comparison](https://github.com/walidsharif-dev/night-shift#when-a-different-dispatch-order-helps) · [Read the results](https://github.com/walidsharif-dev/night-shift/blob/main/closures.csv)
 
-The harbour and costs are fictional. Each experiment runs in your browser. I use OpenAI Codex to help develop, document and test the work. The repositories describe the assumptions and limits of each model.
+The harbour and costs are fictional. Each experiment runs in your browser. The repositories describe the assumptions and limits of each model.
+
+[Editorial Policy](https://walidsharif.com/editorial-policy/)

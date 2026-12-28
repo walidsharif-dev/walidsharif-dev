@@ -2,7 +2,8 @@
 
 I’m **Walid Sharif**, an entrepreneur in Perth, Western Australia. I use simulations to explore how robotics can change transport and industrial operations. If a port misses its deadline, would you change the dispatch order or buy another crane?
 
-[About me](https://walidsharif.com/) · [Hugging Face](https://huggingface.co/walidsharif-dev) · [Kaggle](https://www.kaggle.com/walidsharifdev) · [ORCID](https://orcid.org/0009-0008-0214-3095) · [Ascentborn](https://ascentborn.com/) · [Research roadmap](https://github.com/walidsharif-dev/walidsharif-dev/blob/main/ROADMAP.md)
+[About me](https://walidsharif.com/) · [Studio](https://walidsharif.com/studio/) · [YouTube](https://www.youtube.com/@WalidSharifDev) · [X](https://x.com/WalidsharifDev) · [Ascentborn](https://ascentborn.com/)  
+[Hugging Face](https://huggingface.co/walidsharif-dev) · [Kaggle](https://www.kaggle.com/walidsharifdev) · [ORCID](https://orcid.org/0009-0008-0214-3095) · [Research roadmap](https://github.com/walidsharif-dev/walidsharif-dev/blob/main/ROADMAP.md)
 
 ## HARBOUR 2050 · Would a second crane help?
 
